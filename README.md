@@ -36,8 +36,8 @@ Built as an open-source alternative to AI wearable cameras that charge monthly f
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/HelloJessicaM/video-moment-extractor.git
-   cd video-moment-extractor
+   git clone https://github.com/HelloJessicaM/Video-Moment-Extractor.git
+   cd Video-Moment-Extractor
    ```
 2. Install the Python libraries:
    ```bash
@@ -410,4 +410,6 @@ Laws about recording conversations vary by place, and some require everyone's co
 
 ## License
 
-MIT License: free to use, modify and share.
+Released under [The Unlicense](https://unlicense.org): this is free and unencumbered software released into the public domain. Use it, modify it, share it, build on it, even sell it. No permission needed.
+
+Credit or a shout-out is appreciated (but not required) if you love it, use it, or build something cool on top of it. Questions and ideas are welcome in the Issues tab.
